@@ -30,7 +30,7 @@ function RegisterForm() {
 
     const timer = setTimeout(() => {
       setSlowRequest(true);
-    }, 5000);
+    }, 1500);
 
     try {
       await api.post("/register", {
