@@ -39,7 +39,7 @@ function LoginForm() {
 
     const timer = setTimeout(() => {
       setSlowRequest(true);
-    }, 5000);
+    }, 1500);
 
     try {
       const res = await api.post("/login", {
